@@ -298,6 +298,69 @@
 
 ---
 
+## 📘 Chapter 14 — Kubernetes Probes & Lifecycle Hooks
+
+<div align="right">
+
+[![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/2pkSC-nQWsQ?si=kcrys762mVjcRP3b)
+
+</div>
+
+**Topics covered:**
+
+- Liveness Probe
+- Readiness Probe
+- Startup Probe
+- HTTP / TCP / Exec Probes
+- Failure Thresholds
+- Initial Delay & Timeout Settings
+- PreStop & PostStart Hooks
+- Graceful Shutdown
+
+---
+
+## 📘 Chapter 15 — Kubernetes HPA & VPA Explained
+
+<div align="right">
+
+[![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/negy0ON6nAg?si=SpoqdvXrCyExLoWN)
+
+</div>
+
+**Topics covered:**
+
+- What is HPA?
+- CPU-Based Autoscaling
+- Memory-Based Autoscaling: Why NOT
+- Custom Metrics
+- Stabilization Windows & HPA Tuning
+- VerticalPodAutoscaler (VPA)
+- HPA + VPA Interaction & Safe Patterns
+- Cluster Autoscaler + HPA Coordination
+- scaleTargetRef
+
+---
+
+## 📘 Chapter 16 — Kubernetes Role Based Access Control
+
+<div align="right">
+
+[![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/AnTmz4m_fpE?si=v2SaE45K4hb1As1J)
+
+</div>
+
+**Topics covered:**
+
+- RBAC Overview
+- Role vs ClusterRole
+- RoleBinding vs ClusterRoleBinding
+- ServiceAccounts
+- Default ServiceAccount
+
+---
+
+
+
 <div align="center">
 
 📌 **More chapters are on the way.**
