@@ -30,6 +30,9 @@
 | 11 | [Node Affinity, Taints & Tolerations](#-chapter-11--node-affinity-taints--tolerations) | NodeSelector, Affinity, Zonal spread | Coming soon |
 | 12 | [DaemonSets](#-chapter-12--daemonsets) | YAML, Node Selectors, Update Strategies | Coming soon |
 | 13 | [Jobs & CronJobs](#-chapter-13--jobs--cronjobs) | Parallelism, Failure handling, History limits | Coming soon |
+| 14 | [Kubernetes Probes & Lifecycle Hooks](#-chapter-14--kubernetes-probes--lifecycle-hooks) | Liveness, Readiness, Startup, Lifecycle Hooks | Coming soon |
+| 15 | [Kubernetes HPA & VPA Explained](#-chapter-15--kubernetes-hpa--vpa-explained) | HPA, VPA, Autoscaling, Custom Metrics | Coming soon |
+| 16 | [Kubernetes Role Based Access Control](#-chapter-16--kubernetes-role-based-access-control) | RBAC, Roles, Bindings, ServiceAccounts | Coming soon |
 
 ---
 
